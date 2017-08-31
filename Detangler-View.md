@@ -1,6 +1,6 @@
 # **Presentation of the View**
 
-The Detangler View is a Visualization tool that enable the user to fully understand the behavior of the Data that he provides.
+The Detangler View is a Visualization tool enabling users to fully understand the behavior of the data it provides.
 
 The Detangler View provides 3 different Panels. Each One is composed of a graph with nodes and links which are representing the Data. On the top of each graph, we have access to many functionalities such as filters or a searching bar.
 
